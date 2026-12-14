@@ -1,0 +1,15 @@
+gymnasium
+stable-baselines3
+torch
+tensorboard
+pandas
+numpy
+scipy
+requests
+matplotlib
+plotly
+fastapi
+uvicorn
+streamlit
+httpx
+pytest

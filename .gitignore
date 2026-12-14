@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+.venv/
+.pytest_cache/
+data/raw/
+runs/
+logs/
+# keep only the final model in git
+models/*
+!models/ppo_best.zip
