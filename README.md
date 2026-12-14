@@ -1,4 +1,4 @@
-# ⚡ GridCharge RL
+# GridCharge RL
 
 Cost-optimised charging of an electric-vehicle fleet with reinforcement learning (PPO), trained on real German day-ahead electricity prices.
 
