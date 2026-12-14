@@ -7,4 +7,4 @@ runs/
 logs/
 # keep only the final model in git
 models/*
-!models/ppo_best.zip
+!models/ppo_best.zipdata/
