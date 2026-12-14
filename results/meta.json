@@ -1,0 +1,8 @@
+{
+  "best_seed": 0,
+  "best_method": "PPO_s0",
+  "split": "test",
+  "n_days": 364,
+  "grid_limit_kw": 30.0,
+  "start_hour": 12
+}
